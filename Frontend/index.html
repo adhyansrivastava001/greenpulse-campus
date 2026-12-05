@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101812">
+  <title>GREENPULSE CAMPUS — Small actions. Living change.</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="ambient ambient-left"></div>
+  <div class="ambient ambient-right"></div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <section class="auth-screen" id="auth-screen">
+    <header class="auth-topbar">
+      <a class="brand" href="#" aria-label="GreenPulse Campus">
+        <span class="brand-symbol">g<span>.</span></span>
+        <span>GREENPULSE <small>CAMPUS</small></span>
+      </a>
+      <span class="top-note"><i></i> YOUR CAMPUS, IN MOTION</span>
+    </header>
+    <main class="auth-main">
+      <section class="auth-copy">
+        <div class="eyebrow"><span class="eyebrow-line"></span> A BETTER KIND OF CAMPUS CULTURE</div>
+        <h1>Small actions.<br><span class="text-green">Living change.</span></h1>
+        <p>Every trip, refill and thoughtful choice adds up. Build greener habits and see the difference you make, one real-world action at a time.</p>
+        <div class="auth-proof">
+          <div class="proof-avatar">✳</div><div><strong>Progress, not perfection.</strong><span>Make your next good choice count.</span></div>
+        </div>
+        <div class="auth-globe" aria-hidden="true">
+          <div class="globe-orbit orbit-a"></div><div class="globe-orbit orbit-b"></div>
+          <div class="globe-sphere"><span class="continent continent-a"></span><span class="continent continent-b"></span><span class="continent continent-c"></span><span class="globe-shine"></span></div>
+          <span class="globe-spark spark-a">✳</span><span class="globe-spark spark-b">✦</span>
+          <div class="globe-label">A LITTLE LESS CARBON<span>A LOT MORE POSSIBILITY</span></div>
+        </div>
+      </section>
+
+      <section class="auth-card">
+        <div class="auth-card-heading">
+          <span class="eyebrow">WELCOME TO THE MOVEMENT</span>
+          <h2 id="auth-title">Good to have you back.</h2>
+          <p id="auth-subtitle">Sign in and keep your green streak going.</p>
+        </div>
+        <div class="auth-switch" role="tablist" aria-label="Account options">
+          <button class="auth-tab active" id="login-tab" type="button" role="tab" aria-selected="true">Sign in</button>
+          <button class="auth-tab" id="register-tab" type="button" role="tab" aria-selected="false">Create account</button>
+        </div>
+        <form class="auth-form" id="auth-form">
+          <label for="auth-email">Campus email</label>
+          <input id="auth-email" name="email" type="email" placeholder="you@campus.edu" autocomplete="email" required maxlength="160">
+          <label id="name-label" for="auth-name" hidden>Your name</label>
+          <input id="auth-name" name="name" type="text" placeholder="Your name" autocomplete="name" maxlength="60" hidden>
+          <label for="auth-password">Password</label>
+          <input id="auth-password" name="password" type="password" placeholder="At least 8 characters" autocomplete="current-password" minlength="8" required maxlength="72">
+          <button class="button button-primary auth-submit" id="auth-submit" type="submit"><span>Sign in</span><span aria-hidden="true">↗</span></button>
+        </form>
+        <div class="auth-divider"><span>OR TRY THE DEMO</span></div>
+        <button class="button button-quiet demo-button" id="demo-login" type="button"><span class="demo-icon">✳</span><span><strong>Explore the campus demo</strong><small>Sign in with a ready-made student profile</small></span><span class="demo-arrow">→</span></button>
+        <p class="auth-credentials">Demo: <strong>demo@greenpulse.edu</strong><span>·</span><strong>GreenPulse17!</strong></p>
+        <p class="auth-footnote">Your password is securely hashed. Your impact belongs to you.</p>
+      </section>
+    </main>
+    <footer class="auth-footer"><span>GREENPULSE CAMPUS</span><span>BUILT ON BETTER HABITS &nbsp;·&nbsp; NO ACTION TOO SMALL</span></footer>
+  </section>
+
+  <section class="app-shell hidden" id="app-shell">
+    <aside class="sidebar">
+      <a class="brand sidebar-brand" href="#" aria-label="GreenPulse Campus home">
+        <span class="brand-symbol">g<span>.</span></span>
+        <span>GREENPULSE <small>CAMPUS</small></span>
+      </a>
+      <div class="side-label">YOUR SPACE</div>
+      <nav class="side-nav" aria-label="Main navigation">
+        <button class="nav-link active" type="button" data-view="dashboard"><span class="nav-icon">⌂</span>Overview</button>
+        <button class="nav-link" type="button" data-view="log"><span class="nav-icon">＋</span>Log an action</button>
+        <button class="nav-link" type="button" data-view="activity"><span class="nav-icon">↗</span>My activity</button>
+        <button class="nav-link" type="button" data-view="leaderboard"><span class="nav-icon">♧</span>Leaderboard</button>
+      </nav>
+      <div class="side-label side-label-lower">ACCOUNT</div>
+      <button class="nav-link" type="button" data-view="profile"><span class="nav-icon">◉</span>My profile</button>
+      <div class="sidebar-bottom">
+        <div class="sidebar-mission"><span class="mission-icon">✳</span><strong>One campus.<br>Many better choices.</strong><span>Every action moves us forward.</span></div>
+        <div class="sidebar-user"><span class="avatar" id="sidebar-avatar">G</span><span class="sidebar-user-copy"><strong id="sidebar-name">Student</strong><small id="sidebar-email">student@campus.edu</small></span><button class="icon-button" id="logout-button" type="button" aria-label="Log out" title="Log out">↗</button></div>
+      </div>
+    </aside>
+
+    <main class="main-panel">
+      <header class="app-topbar">
+        <div><span class="breadcrumb">CAMPUS IMPACT</span><span class="breadcrumb-divider">/</span><span class="breadcrumb-current" id="page-label">Overview</span></div>
+        <div class="topbar-actions"><span class="campus-status"><i></i> COMMUNITY IS GROWING</span><button class="mobile-profile" data-view="profile" type="button"><span class="avatar" id="mobile-avatar">G</span></button></div>
+      </header>
+
+      <div class="page-content">
+        <section class="page-view" id="view-dashboard">
+          <div class="welcome-row">
+            <div><div class="eyebrow"><span class="eyebrow-line"></span> YOUR IMPACT, IN REAL TIME</div><h1>Good morning, <span id="welcome-name">there</span><span class="greeting-dot">.</span></h1><p class="section-subtitle">A few mindful choices can make an extraordinary difference.</p></div>
+            <button class="button button-primary log-cta" type="button" data-go="log"><span>Log an action</span><span aria-hidden="true">＋</span></button>
+          </div>
+
+          <div class="stats-grid" id="stats-grid">
+            <article class="stat-card stat-points"><div class="stat-top"><span class="stat-label">TOTAL POINTS</span><span class="stat-icon">✳</span></div><strong class="stat-value" id="stat-points">—</strong><span class="stat-caption">earned through action</span><span class="stat-orb"></span></article>
+            <article class="stat-card stat-carbon"><div class="stat-top"><span class="stat-label">EST. CO₂ AVOIDED</span><span class="stat-icon">↘</span></div><strong class="stat-value"><span id="stat-carbon">—</span><small>kg</small></strong><span class="stat-caption">estimated · your actions add up</span><span class="stat-orb"></span></article>
+            <article class="stat-card stat-actions"><div class="stat-top"><span class="stat-label">GOOD CHOICES</span><span class="stat-icon">↗</span></div><strong class="stat-value" id="stat-actions">—</strong><span class="stat-caption">actions logged so far</span><span class="stat-orb"></span></article>
+            <article class="stat-card stat-streak"><div class="stat-top"><span class="stat-label">CURRENT STREAK</span><span class="stat-icon">⌁</span></div><strong class="stat-value"><span id="stat-streak">—</span><small>days</small></strong><span class="stat-caption">showing up matters</span><span class="stat-orb"></span></article>
+          </div>
+
+          <div class="dashboard-grid">
+            <section class="panel impact-panel">
+              <div class="panel-heading"><div><span class="eyebrow">SMALL ACTIONS, WIDER RIPPLE</span><h2>Your campus, in balance.</h2></div><span class="panel-kicker">PERSONAL IMPACT</span></div>
+              <div class="globe-scene" aria-label="Three dimensional illustrated green campus globe">
+                <div class="scene-halo"></div><div class="scene-orbit scene-orbit-back"></div>
+                <div class="campus-globe"><div class="globe-land land-one"></div><div class="globe-land land-two"></div><div class="globe-land land-three"></div><div class="globe-equator"></div><div class="campus-mark"><span>✳</span><small>YOUR CAMPUS</small></div></div>
+                <div class="scene-orbit scene-orbit-front"></div><span class="scene-dot dot-one"></span><span class="scene-dot dot-two"></span><span class="scene-star">✦</span>
+                <div class="scene-caption"><strong id="globe-action-count">0</strong><span>actions setting change in motion</span></div>
+              </div>
+              <div class="impact-note"><span class="note-icon">↗</span><span>Impact values are estimates. Consistency is what counts.</span><button type="button" class="text-button" data-go="log">Make a difference <span>→</span></button></div>
+            </section>
+            <section class="panel catalog-panel">
+              <div class="panel-heading"><div><span class="eyebrow">GOOD THINGS TO DO</span><h2>Small wins, daily.</h2></div><button class="text-button" data-go="log" type="button">All actions <span>→</span></button></div>
+              <div class="quick-actions" id="quick-actions"><div class="loading-line"></div><div class="loading-line"></div><div class="loading-line"></div></div>
+              <p class="estimate-footnote">CO₂ estimates are indicative averages, not measurements.</p>
+            </section>
+          </div>
+
+          <section class="panel recent-panel">
+            <div class="panel-heading"><div><span class="eyebrow">YOUR HABITS TAKING SHAPE</span><h2>Recent activity</h2></div><button class="text-button" data-go="activity" type="button">View history <span>→</span></button></div>
+            <div id="recent-activity" class="activity-list"><div class="loading-line"></div><div class="loading-line"></div></div>
+          </section>
+        </section>
+
+        <section class="page-view hidden" id="view-log">
+          <div class="view-intro"><div class="eyebrow"><span class="eyebrow-line"></span> YOUR NEXT GOOD CHOICE</div><h1>Make it count.</h1><p class="section-subtitle">Choose something you actually did. Your points and impact are estimated from your action and quantity.</p></div>
+          <div class="log-layout">
+            <section class="panel log-panel"><div class="panel-heading"><div><span class="eyebrow">REAL LIFE, REAL PROGRESS</span><h2>Log an action</h2></div><span class="form-step">01 <i>/ 01</i></span></div>
+              <form id="action-form" class="action-form">
+                <label for="action-select">What did you do?</label>
+                <select id="action-select" name="actionId" required><option value="">Loading actions…</option></select>
+                <div class="selected-action-preview" id="selected-action-preview"><span class="preview-icon">✳</span><span>Choose an action to see its estimated impact.</span></div>
+                <div class="form-pair"><div><label for="action-quantity">How many?</label><div class="quantity-control"><button type="button" id="quantity-minus" aria-label="Decrease quantity">−</button><input id="action-quantity" name="quantity" type="number" min="1" max="100" value="1" required><button type="button" id="quantity-plus" aria-label="Increase quantity">＋</button></div></div><div><label for="action-date">When?</label><input id="action-date" name="date" type="date" required></div></div>
+                <label for="action-note">A note <span class="optional">(optional)</span></label>
+                <textarea id="action-note" name="note" rows="3" maxlength="240" placeholder="Anything you want to remember about it?"></textarea>
+                <div class="form-message" id="action-message" role="status" aria-live="polite"></div>
+                <button class="button button-primary submit-action" id="action-submit" type="submit"><span>Save this action</span><span aria-hidden="true">↗</span></button>
+              </form>
+            </section>
+            <aside class="panel log-aside"><div class="aside-spark">✳</div><span class="eyebrow">THE GOOD STUFF ADDS UP</span><h2>No action is too small.</h2><p>Choose what matches your day. We use a clear estimated CO₂ value per unit, then calculate your points and impact for the amount you enter.</p><div class="impact-example"><span>EXAMPLE · 1 CAMPUS BIKE TRIP</span><strong>+20 <small>points</small></strong><strong>~0.8 <small>kg CO₂</small></strong></div><p class="estimate-footnote">Illustrative estimates help build awareness. Actual impact depends on your local alternatives.</p></aside>
+          </div>
+        </section>
+
+        <section class="page-view hidden" id="view-activity">
+          <div class="view-intro"><div class="eyebrow"><span class="eyebrow-line"></span> SHOWING UP, ONE DAY AT A TIME</div><h1>Your actions, <span class="text-green">adding up.</span></h1><p class="section-subtitle">A record of the choices you’ve made and the estimated impact they’ve created.</p></div>
+          <section class="panel history-panel"><div class="panel-heading"><div><span class="eyebrow">YOUR PERSONAL HISTORY</span><h2>All activity</h2></div><span class="history-count" id="history-count">0 actions</span></div><div id="full-activity" class="activity-list"><div class="loading-line"></div></div></section>
+        </section>
+
+        <section class="page-view hidden" id="view-leaderboard">
+          <div class="view-intro"><div class="eyebrow"><span class="eyebrow-line"></span> BETTER, TOGETHER</div><h1>Campus <span class="text-green">good energy.</span></h1><p class="section-subtitle">Celebrating consistency and care, not competition. Your place updates with each action.</p></div>
+          <section class="panel leaderboard-panel"><div class="panel-heading"><div><span class="eyebrow">THE CAMPUS COMMUNITY</span><h2>Impact leaderboard</h2></div><span class="leaderboard-badge">✳ &nbsp; LIVE FROM CAMPUS</span></div><div class="leaderboard-head"><span>RANK</span><span>STUDENT</span><span>ACTIONS</span><span>CO₂ EST.</span><span>POINTS</span></div><div id="leaderboard-list" class="leaderboard-list"><div class="loading-line"></div></div><div class="leaderboard-note">Your account is highlighted. Points come from logged actions, not quizzes.</div></section>
+        </section>
+
+        <section class="page-view hidden" id="view-profile">
+          <div class="view-intro"><div class="eyebrow"><span class="eyebrow-line"></span> YOUR PLACE IN THE MOVEMENT</div><h1>Your <span class="text-green">profile.</span></h1><p class="section-subtitle">Your campus identity and the progress you’ve made so far.</p></div>
+          <div class="profile-layout"><section class="panel profile-card"><div class="profile-identity"><span class="profile-avatar" id="profile-avatar">G</span><div><span class="eyebrow">GREENPULSE STUDENT</span><h2 id="profile-heading">Student</h2><p id="profile-email">student@campus.edu</p></div></div><form id="profile-form" class="profile-form"><label for="profile-name">Display name</label><input id="profile-name" type="text" maxlength="60" required><label for="profile-email-input">Campus email</label><input id="profile-email-input" type="email" disabled><div class="form-message" id="profile-message" role="status" aria-live="polite"></div><button class="button button-primary" id="profile-save" type="submit"><span>Save profile</span><span aria-hidden="true">↗</span></button></form></section>
+            <aside class="panel security-card"><span class="security-icon">⌑</span><span class="eyebrow">ACCOUNT & PRIVACY</span><h2>Your account is yours.</h2><p>Your password is one-way hashed on the server. Your profile and activity are stored in the local campus database.</p><button class="button button-danger" type="button" id="profile-logout">Sign out of GreenPulse <span>↗</span></button></aside></div>
+        </section>
+        <div class="page-loading hidden" id="page-loading"><span class="spinner"></span><span>Gathering your campus impact…</span></div>
+      </div>
+      <footer class="app-footer"><span>GREENPULSE CAMPUS</span><span>ESTIMATES ARE A STARTING POINT. YOUR HABITS ARE THE IMPACT.</span></footer>
+    </main>
+  </section>
+  <script src="app.js"></script>
+</body>
+</html>

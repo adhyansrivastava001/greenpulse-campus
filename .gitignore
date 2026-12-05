@@ -1,0 +1,17 @@
+# Java build output
+Backend/target/
+*.class
+*.log
+
+# Local H2 database and logs
+Backend/data/
+Backend/*.mv.db
+Backend/*.trace.db
+
+# Machine-specific editor and modernization state
+.vscode/
+.github/modernize/
+
+# OS files
+Thumbs.db
+.DS_Store
